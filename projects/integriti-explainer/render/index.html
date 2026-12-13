@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Integriti explainer renderer</title>
+<style>
+@font-face { font-family: "Anton"; src: url(fonts/anton-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Oswald"; font-weight: 600; src: url(fonts/oswald-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "BarlowC"; font-weight: 700; src: url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Baloo"; font-weight: 700; src: url(fonts/baloo-2-latin-700-normal.woff2) format("woff2"); }
+html, body { margin: 0; padding: 0; background: #000; }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #fff; }
+.scene { position: absolute; inset: 0; display: none; overflow: hidden; }
+.bg-yellow { background: #FBE07E; }
+.bg-blue { background: #B9DEF8; }
+.bg-white { background: #FFFFFF; }
+.deco { position: absolute; border-radius: 50%; opacity: .35; }
+.textbox { position: absolute; display: flex; flex-wrap: wrap; align-items: flex-end; align-content: center;
+  column-gap: 2.4em; row-gap: 0.6em; font-size: 10px; }
+.textbox.center { justify-content: center; }
+.w { display: inline-block; white-space: nowrap; transform-origin: 50% 70%; will-change: transform, opacity; }
+.big { font-family: "Anton", sans-serif; font-size: 13em; line-height: 1.1; text-transform: uppercase; letter-spacing: .01em;
+  -webkit-text-stroke: 0; paint-order: stroke fill; }
+.mid { font-family: "Oswald", sans-serif; font-weight: 600; font-size: 8.2em; line-height: 1.12; }
+.small { font-family: "BarlowC", sans-serif; font-weight: 700; font-size: 5.4em; line-height: 1.0; color: #111; }
+.stack { display: inline-flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; line-height: .95; margin-bottom: .15em; }
+.stack .small { line-height: .95; }
+.c-red { color: #D62828; } .c-green { color: #15803D; } .c-blue { color: #1D4ED8; }
+.c-maroon { color: #8B1E3F; } .c-orange { color: #EE6C00; } .c-navy { color: #1F2A44; } .c-ink { color: #111; }
+.big.c-red { text-shadow: 0 .05em 0 rgba(120,0,0,.18); }
+.ill { position: absolute; will-change: transform; }
+.ill svg { width: 100%; height: 100%; overflow: visible; }
+.facecard { position: absolute; will-change: transform, opacity; }
+.facecard .frame { width: 100%; height: 100%; border-radius: 48px; overflow: hidden; border: 12px solid #fff;
+  box-shadow: 0 24px 60px rgba(0,0,0,.25); box-sizing: border-box; background: #ccc; }
+.facecard img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.nametag { position: absolute; left: 50%; bottom: -54px; transform: translateX(-50%); background: #1F2A44; color: #fff;
+  border-radius: 999px; padding: 10px 40px 14px; text-align: center; white-space: nowrap; box-shadow: 0 10px 24px rgba(0,0,0,.2); }
+.nametag .nm { font-family: "Anton", sans-serif; font-size: 58px; letter-spacing: .04em; line-height: 1; text-transform: uppercase; }
+.nametag .rl { font-family: "BarlowC", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: .12em; color: #FBE07E; text-transform: uppercase; }
+.iconslot { position: absolute; display: flex; flex-direction: column; align-items: center; }
+.iconslot .disc { width: 330px; height: 330px; border-radius: 50%; background: #fff; box-shadow: 0 14px 30px rgba(0,0,0,.15); overflow: hidden; }
+.iconslot .lbl { margin-top: 22px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; column-gap: 18px; row-gap: 0; width: 400px; font-size: 10px; }
+.iconslot .lbl .big { font-size: 8.4em; line-height: 1.05; }
+.iconslot .lbl .small { font-size: 5.4em; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="data.js"></script>
+<script src="lib.js"></script>
+<script src="ills1.js"></script>
+<script src="ills2.js"></script>
+<script src="ills3.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>

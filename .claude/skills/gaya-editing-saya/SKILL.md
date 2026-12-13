@@ -33,6 +33,17 @@ Data and facts shown visually — numbers, charts, steps, timelines, comparisons
 - Good sources: `opus-motion` (`stats-reveal`, data/HUD, `history-timeline`, `onboarding-steps`), `explainer-default`, `openmontage` (animated-explainer pipeline).
 - Sound: `tone-step-*` and data ticks as items build (`sfx-kit`).
 
+## Gaya explainer kinetic typography (landscape, dari projek integriti-explainer)
+Bila owner minta video explainer dari video orang bercakap (contoh: `projects/integriti-explainer/`):
+- **Format ikut arahan**: boleh 16:9 1920×1080 (mengatasi 9:16 di atas), panjang sama dengan video asal, audio asal sebagai narasi.
+- **Latar flat** bertukar setiap babak: kuning lembut `#FBE07E`, biru muda `#B9DEF8`, putih.
+- **Font**: Anton (kata kunci, huruf besar), Oswald 600 (perkataan biasa), Barlow Condensed 700 (penghubung kecil hitam).
+- **Warna kata kunci**: merah `#D62828`, hijau `#15803D`, biru `#1D4ED8`, maroon `#8B1E3F`, oren `#EE6C00`.
+- **Teks = suara, perkataan demi perkataan**, setiap perkataan muncul pada masa ia disebut (forced alignment). Jangan tindan (stack) perkataan kecil — urutan bacaan mesti jelas.
+- **Ilustrasi 2D flat, bulat & mesra**, satu ilustrasi baru setiap 2–4 s, tiada yang berulang; watak pelbagai kaum/hijab/umur.
+- **Muka penyampai**: kad bucu bulat + nama setiap kali penyampai baru mula (3–5 s).
+- **Audio**: noise reduction (DeepFilterNet3), normalize setiap penyampai, SFX bermakna ikut perkataan (sfx-kit) ~10 dB di bawah suara, muzik ceria sangat perlahan dengan ducking.
+
 ## Rules
 - Hook in the first 1–2 seconds; keep pace fast (cut or change something every ~1–2 s).
 - Check a contact sheet / still of the render before handing over.

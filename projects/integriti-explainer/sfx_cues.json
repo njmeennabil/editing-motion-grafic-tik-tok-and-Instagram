@@ -1,0 +1,1514 @@
+[
+{
+"t": 0.64,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 3.581,
+"id": "whoosh-fast-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 5.281,
+"id": "money-coin-drop",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 5.621,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 6.131,
+"id": "move-bounce",
+"kind": "question",
+"prio": 4,
+"gain": 0.0
+},
+{
+"t": 7.382,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 8.082,
+"id": "time-timer",
+"kind": "time",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 8.822,
+"id": "impact-heavy-firm",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 10.582,
+"id": "money-register",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 11.252,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 11.682,
+"id": "pop-large-bubble",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 12.162,
+"id": "transform-grow",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 13.123,
+"id": "pop-medium-bubble",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 14.103,
+"id": "impact-light-soft",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 15.643,
+"id": "mechanical-ratchet-light",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 17.364,
+"id": "swipe-medium-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 19.924,
+"id": "money-notes",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 21.144,
+"id": "notification-alert-soft",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 24.075,
+"id": "move-spring",
+"kind": "question",
+"prio": 4,
+"gain": 0.0
+},
+{
+"t": 25.105,
+"id": "whoosh-fast-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 27.486,
+"id": "notification-failure-knock",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 28.586,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 29.846,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 31.086,
+"id": "swipe-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 32.367,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 33.467,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 34.267,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 36.407,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 36.828,
+"id": "notification-success-soft",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 37.548,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 38.928,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 40.588,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 40.928,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 41.809,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 42.569,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 42.869,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 43.539,
+"id": "whoosh-fast-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 44.689,
+"id": "notification-failure-minor",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 45.359,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 46.429,
+"id": "notification-failure-wobble",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 47.35,
+"id": "money-coins-pour",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 48.59,
+"id": "swipe-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 51.172,
+"id": "money-coin-stack",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 51.432,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 52.092,
+"id": "notification-failure-low",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 52.852,
+"id": "mechanical-latch-heavy",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 53.543,
+"id": "move-bounce",
+"kind": "question",
+"prio": 4,
+"gain": 0.0
+},
+{
+"t": 54.84,
+"id": "swipe-medium-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 55.974,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 56.594,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 57.715,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 58.075,
+"id": "tone-ding-high",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 58.475,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 59.716,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 60.376,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 60.956,
+"id": "notification-success-bubble",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 61.737,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 62.777,
+"id": "data-number-land",
+"kind": "time",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 63.117,
+"id": "time-stopwatch",
+"kind": "time",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 64.178,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 64.758,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 65.058,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 65.298,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 65.968,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 66.899,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 67.64,
+"id": "shimmer-short-soft",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 68.32,
+"id": "notification-success-pluck",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 69.22,
+"id": "notification-error-soft",
+"kind": "reject",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 69.721,
+"id": "notification-failure-pluck",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 70.041,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 70.321,
+"id": "impact-medium-hard",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 70.991,
+"id": "swish-hard",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 71.381,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 71.902,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 73.042,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 74.283,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 74.583,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 75.253,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 75.924,
+"id": "impact-heavy-soft",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 77.284,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 78.005,
+"id": "swipe-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 78.925,
+"id": "tone-ding-mid",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 79.825,
+"id": "notification-success-clear",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 80.495,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 82.407,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 83.147,
+"id": "money-coin-drop",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 84.117,
+"id": "swipe-medium-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 85.228,
+"id": "notification-success-soft",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 85.868,
+"id": "swish-hard",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 87.909,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 89.05,
+"id": "time-timer",
+"kind": "time",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 90.13,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 91.771,
+"id": "notification-failure-knock",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 92.671,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 93.341,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 93.571,
+"id": "notification-failure-minor",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 94.071,
+"id": "money-register",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 95.651,
+"id": "notification-failure-wobble",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 96.412,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 98.242,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 99.612,
+"id": "impact-heavy-firm",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 100.292,
+"id": "mechanical-latch-heavy",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 101.072,
+"id": "swipe-medium-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 102.633,
+"id": "money-notes",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 104.173,
+"id": "digital-denied",
+"kind": "reject",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 104.843,
+"id": "swish-hard",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 107.174,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 108.254,
+"id": "whoosh-fast-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 110.514,
+"id": "money-coins-pour",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 110.814,
+"id": "notification-failure-low",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 111.484,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 112.975,
+"id": "pop-large-bubble",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 113.635,
+"id": "impact-medium-hard",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 114.835,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 115.115,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 116.035,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 117.055,
+"id": "notification-alert-soft",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 117.555,
+"id": "money-coin-stack",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 119.326,
+"id": "swipe-medium-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 120.536,
+"id": "money-coin-drop",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 120.816,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 122.276,
+"id": "tone-ding-high",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 122.946,
+"id": "swish-hard",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 123.997,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 126.407,
+"id": "whoosh-fast-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 127.877,
+"id": "impact-heavy-soft",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 129.538,
+"id": "money-register",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 130.418,
+"id": "money-notes",
+"kind": "money",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 131.138,
+"id": "transform-grow",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 131.798,
+"id": "pop-medium-bubble",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 132.798,
+"id": "swipe-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 133.678,
+"id": "impact-light-soft",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 135.649,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 136.419,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 137.599,
+"id": "swipe-medium-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 138.619,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 139.159,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 139.98,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 140.6,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 141.72,
+"id": "swish-hard",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 143.201,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 143.741,
+"id": "notification-failure-pluck",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 144.341,
+"id": "notification-failure-knock",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 145.531,
+"id": "move-spring",
+"kind": "question",
+"prio": 4,
+"gain": 0.0
+},
+{
+"t": 146.151,
+"id": "whoosh-fast-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 146.401,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 147.302,
+"id": "mechanical-ratchet-light",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 147.822,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 148.502,
+"id": "notification-failure-minor",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 149.642,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 150.342,
+"id": "pop-large-bubble",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 153.143,
+"id": "notification-success-bubble",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 153.783,
+"id": "swipe-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 154.203,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 154.983,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 155.424,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 155.724,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 157.384,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 157.604,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 158.064,
+"id": "impact-heavy-firm",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 158.864,
+"id": "swipe-medium-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 159.825,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 160.065,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 160.905,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 163.786,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 166.636,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 168.247,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 169.527,
+"id": "swipe-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 169.747,
+"id": "notification-error-clear",
+"kind": "reject",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 170.547,
+"id": "notification-failure-wobble",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 171.217,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 171.668,
+"id": "notification-failure-low",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 172.788,
+"id": "shimmer-short-soft",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 174.548,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 174.928,
+"id": "notification-success-pluck",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 175.789,
+"id": "swish-hard",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 176.849,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 177.519,
+"id": "whoosh-fast-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 177.749,
+"id": "time-clock",
+"kind": "clock",
+"prio": 3,
+"gain": -4
+},
+{
+"t": 178.029,
+"id": "tone-ding-mid",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 178.449,
+"id": "notification-success-clear",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 179.59,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 180.19,
+"id": "data-number-land",
+"kind": "time",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 181.25,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 184.691,
+"id": "notification-alert-soft",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 185.061,
+"id": "move-bounce",
+"kind": "question",
+"prio": 4,
+"gain": 0.0
+},
+{
+"t": 185.681,
+"id": "swipe-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 187.272,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 188.272,
+"id": "notification-success-soft",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 188.872,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 189.472,
+"id": "transform-grow",
+"kind": "build",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 190.503,
+"id": "swipe-medium-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 191.253,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 192.073,
+"id": "tone-ding-high",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 192.713,
+"id": "notification-success-bubble",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 193.414,
+"id": "shimmer-short-soft",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 194.454,
+"id": "pop-medium-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 196.324,
+"id": "whoosh-fast-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 197.435,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 198.535,
+"id": "notification-success-pluck",
+"kind": "good",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 199.095,
+"id": "notification-error-soft",
+"kind": "reject",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 199.435,
+"id": "notification-failure-pluck",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 200.105,
+"id": "swish-medium",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 202.816,
+"id": "notification-failure-knock",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 204.157,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 205.377,
+"id": "notification-failure-minor",
+"kind": "bad",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 206.577,
+"id": "mechanical-latch-heavy",
+"kind": "power",
+"prio": 3,
+"gain": 0.0
+},
+{
+"t": 207.607,
+"id": "whoosh-fast-soft",
+"kind": "transition",
+"prio": 1,
+"gain": -3
+},
+{
+"t": 208.438,
+"id": "pop-small-in",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 210.018,
+"id": "whoosh-fast-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 210.438,
+"id": "notification-success-fanfare",
+"kind": "tada",
+"prio": 5,
+"gain": 0.0
+},
+{
+"t": 210.838,
+"id": "swish-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 211.299,
+"id": "pop-small-bubble",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 212.059,
+"id": "zip-in-soft",
+"kind": "keyword",
+"prio": 2,
+"gain": -2
+},
+{
+"t": 215.41,
+"id": "celebration-applause-small",
+"kind": "applause",
+"prio": 5,
+"gain": -2
+},
+{
+"t": 215.41,
+"id": "celebration-confetti",
+"kind": "confetti",
+"prio": 5,
+"gain": -4
+}
+]
