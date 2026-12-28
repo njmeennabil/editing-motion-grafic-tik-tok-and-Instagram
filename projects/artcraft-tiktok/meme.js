@@ -1,0 +1,1 @@
+window.MEME={"jack":{"n":16,"fps":10,"ext":"jpg"},"leo":{"n":19,"fps":12,"ext":"webp"},"mind":{"n":36,"fps":12,"ext":"jpg"},"pika":{"n":24,"fps":8,"ext":"webp"},"point":{"n":36,"fps":12,"ext":"jpg"},"squid":{"n":34,"fps":12,"ext":"jpg"},"squidcut":{"n":34,"fps":12,"ext":"webp"},"thanos":{"n":30,"fps":10,"ext":"jpg"},"wallet":{"n":8,"fps":10,"ext":"webp"}}
