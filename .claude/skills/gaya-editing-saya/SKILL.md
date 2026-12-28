@@ -33,6 +33,32 @@ Data and facts shown visually — numbers, charts, steps, timelines, comparisons
 - Good sources: `opus-motion` (`stats-reveal`, data/HUD, `history-timeline`, `onboarding-steps`), `explainer-default`, `openmontage` (animated-explainer pipeline).
 - Sound: `tone-step-*` and data ticks as items build (`sfx-kit`).
 
+## Gaya tetap: "Clipping Meme" (diluluskan owner, video ArtCraft)
+**Default untuk semua video** melainkan owner minta lain. Rujukan & template: `projects/artcraft-tiktok/`
+(salin `engine.js`, `style.css`, `index.html`, `timeline.py`, `shoot.js`, `board.py`, `render.js`, `sfx.py`, `music.py`; tulis `shots.js` baru).
+
+**Aliran kerja**
+1. Owner bagi skrip + VO (biasanya folder Drive). Transkrip dengan masa setiap perkataan, buang senyap panjang.
+2. Buat storyboard frame by frame dan **hantar dulu; jangan render sebelum owner setuju**.
+3. Render penuh, semak, hantar. Tawarkan juga versi tanpa muzik (VO + SFX) untuk lagu TikTok.
+- Kalau ada ayat VO yang salah fakta atau tersasul, cadang potong dan beritahu owner; jangan ubah senyap-senyap.
+- Cakap Bahasa Melayu santai dengan owner; teks dalam video pun sama ("korang", "aku", "nak").
+
+**Visual**
+- 9:16 penuh. Warna rata terang bertukar setiap shot: kuning `#ffc92e`, merah `#ea3b2e`, biru `#4e7bfb`, hijau `#12a866`, kertas `#f4f0e6`, gelap `#101116`, atau warna jenama topik.
+- Latar: grid alas potong (cutting mat) atau sinar berputar.
+- Meme pada punch line: foto berbingkai putih dengan kotak selection biru putus-putus + cursor, atau cutout sticker outline putih. Semak kualiti cutout; kalau buruk guna foto berbingkai.
+- Teks: Archivo 900 condensed huruf besar, 1-2 baris, kata kunci warna lain; nama produk Archivo expanded; label JetBrains Mono.
+- Cop senget (stamp) untuk kata kunci, kad UI putih terapung, ikon/skrin **sebenar** produk, garis pangkah merah untuk "ganti X".
+- Senarai panjang: satu item satu skrin (~0.7 s, kiraan 05/15), kemudian jadual penuh dengan highlight berjalan.
+- Kapsyen: kotak gelap di y~1424, maks 4 perkataan, perkataan semasa kuning, ikut VO, tak bercampur dua ayat.
+- Setiap elemen masuk tepat pada perkataan VO. Peralihan 0.3 s: cut, up, left, iris. Tiada frame beku > 1.5 s.
+- CTA hujung: kotak komen menaip kata kunci, mesej link, butang Follow.
+
+**Audio**: VO paling jelas; SFX dari `vendor/sfx-kit` pada setiap gerakan; beat 112 BPM yang turun bila VO bercakap; -14 LUFS, puncak bawah -1.5 dBFS.
+
+**Jangan**: tiru video rujukan sebijik, reka angka/fakta, commit VO atau klip meme ke GitHub.
+
 ## Rules
 - Hook in the first 1–2 seconds; keep pace fast (cut or change something every ~1–2 s).
 - Check a contact sheet / still of the render before handing over.
