@@ -24,7 +24,7 @@ const cursor=(x,y,a,o={})=>B(x,y,70,90,a,`<svg viewBox="0 0 24 30" width="78"><p
 let caps=[];
 function mkcaps(){let c=[];const fl=()=>{if(c.length)caps.push(c);c=[]};
  for(const w of TL.words){const p=c[c.length-1];if(p&&(w[0]-p[1]>.33||c.length>=4||c.map(q=>q[2]).join(' ').length+w[2].length>25||/[,.?]$/.test(p[2])||p[3]!==w[3]||TL.segs.some(g=>g[3]>p[0]+.05&&g[3]<=w[0]+.02)||/^(Dan|Sebab|Apa|Which|Tapi|Dia|serta|dan|tanpa)$/.test(w[2])&&c.length>1))fl();c.push(w)}fl();
- caps=caps.map((c,i)=>({s:c[0][0]-.04,e:Math.min(c[c.length-1][1]+.25,caps[i+1]?caps[i+1][0][0]-.04:1e9),w:c}))}
+ caps=caps.map((c,i)=>({s:c[0][0]-.04,e:Math.min(c[c.length-1][1]+.25,caps[i+1]?caps[i+1][0][0]-.04:1e9,c[0][3]===5?BRK:1e9),w:c}))}
 async function boot(){S.sort((a,b)=>a.start-b.start);const R=$('#shots');mkcaps();
  S.forEach((s,i)=>{s.v=[...TL.segs].reverse().find(q=>q[3]<=s.start+.02)[0];s.end=S[i+1]?S[i+1].start:TL.dur;const d=document.createElement('div');d.className='shot';d.style.background=s.bg;d.innerHTML=s.html;R.append(d);s.el=d;s.as=[...d.querySelectorAll('[data-a]')].map(e=>({e,r:+e.dataset.r,f:+e.dataset.f,k:e.dataset.a.split(';').filter(Boolean).map(q=>{const[n,t]=q.split('@');return[n,+t]})}));s.ms=[...d.querySelectorAll('[data-meme]')]});
  window.IM={};const L=[];for(const k in MEME)for(let i=1;i<=MEME[k].n;i++){const m=new Image();m.src=`assets/meme/${k}/${String(i).padStart(3,'0')}.${MEME[k].ext}`;L.push(m.decode().catch(()=>console.log('BAD '+m.src)))}
