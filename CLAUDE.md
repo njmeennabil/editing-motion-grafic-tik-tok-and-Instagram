@@ -14,6 +14,7 @@ vertical 9:16, built from the three widget types — Floating UI Widget, Kinetic
 | openmontage (wrapper) | OpenMontageInc/OpenMontage | AGPL-3.0 |
 | motion-broll, explainer-default, explainer-engaging, explainer-high-energy, object-separation, sound-effects | Barty-Bart/motion-graphics | MIT |
 | sfx-kit (wrapper) | wyzowl/sfx-kit | CC0 1.0 |
+| voicestudio | debpalash/VoiceStudio | AGPL-3.0 (voice models have their own licences, see NOTICE.md) |
 | gaya-editing-saya | own | — |
 
 Full libraries are git submodules in `vendor/` (opus-motion-library, OpenMontage, sfx-kit). After cloning run:
