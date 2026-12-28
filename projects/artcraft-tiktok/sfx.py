@@ -69,7 +69,9 @@ k=int(.35*SR);duck=np.clip(np.convolve(on,np.ones(k)/k,'same')*2.2,0,1)
 m=rd('assets/music.wav');
 if len(m)<N:m=np.concatenate([m,m])
 m=m[:N].copy();m/=np.sqrt((m**2).mean());m*=(10**(-20/20)*(1-duck)+10**(-30/20)*duck)[:,None];f=int(1.5*SR);m[-f:]*=np.linspace(1,0,f)[:,None]
+NM='--tanpa-muzik' in sys.argv;OUT='out/mix-tanpa-muzik.wav' if NM else 'out/mix.wav'
+if NM:m*=0
 mix=vo[:,None]*1.0+fx*(1-.45*duck)[:,None]+m
 mix.astype('<f4').tofile('out/mix.f32')
-subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','out/mix.f32','-af','acompressor=threshold=-16dB:ratio=2.5:attack=8:release=120,loudnorm=I=-14:TP=-2:LRA=9,aresample=48000','out/mix.wav'],check=True);os.remove('out/mix.f32')
+subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','out/mix.f32','-af','acompressor=threshold=-16dB:ratio=2.5:attack=8:release=120,loudnorm=I=-14:TP=-2:LRA=9,aresample=48000',OUT],check=True);os.remove('out/mix.f32')
 print(len(C),'cue')
