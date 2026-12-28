@@ -82,7 +82,7 @@ shot('20',T2,'var(--paper)','up',mat('#0000000d')+T(60,258,118,'up@.05','Softwar
  TB.map(([k,on,n,nm,d],i)=>{const y=385+i*73,t=.25+i*.13;return ad(k,60,y+6,60,`pop@${t}`,{s:'box-shadow:none;'})+T(138,y+20,36,`left@${t}`,on,{s:'font-family:Archivo;font-weight:700;font-stretch:78%;text-transform:none;letter-spacing:0;'})+T(458,y+18,38,`fade@${t+.08}`,'→',{col:'var(--red)',s:'font-stretch:100%;'})+ic(n,515,y+4,64,`pop@${t+.1}`,{s:'box-shadow:none;'})+T(592,y+18,38,`fade@${t+.12}`,nm,{s:'text-transform:none;font-stretch:82%;font-weight:900;'})+T(830,y+23,29,`fade@${t+.15}`,d,{col:'#666',s:'font-family:Archivo;font-weight:600;font-stretch:88%;text-transform:none;letter-spacing:0;'})}).join(''),0,[1.15,3.6]);
 // ===== PENERANGAN =====
 {let s=G(6,.63),L=t=>G(6,t)-s;
-shot('21',s,'#f3a617','iris',rays('#f3a617','#e99a08')+T(60,280,130,'up@.1','Yang lagi gila')+photo(120,475,840,600,'jack','slam@.35;zoom@.4',{r:-2,sel:1})+
+shot('21',s,'#f3a617','iris',rays('#f3a617','#e99a08')+T(60,280,130,'up@.1','Yang lagi gila')+photo(130,470,800,608,'jack','slam@.35;zoom@.4',{r:-2,sel:1})+
  T(70,1130,170,`stamp@${L(3.4)}`,'<span class="stamp" style="display:inline-block;background:#fff">Halal ✓</span>',{col:'var(--grn)',r:-5,w:520})+T(430,860,190,`stamp@${L(4.4)}`,'<span class="stamp" style="display:inline-block;background:#fff">Bukan pirate</span>',{col:'var(--red)',r:6,w:640,s:'font-size:150px;'}),0,[1.4,3.7]);
 s=G(6,8.13);
 shot('22',s,'var(--paper)','up',mat()+T(60,280,120,`up@${.1}`,'Teknologi AI ni')+T(60,385,250,`slam@${L(9.62)}`,'Sah',{col:'var(--grn)'})+T(490,440,110,`up@${L(10.6)}`,'di sisi<br>undang-undang')+
